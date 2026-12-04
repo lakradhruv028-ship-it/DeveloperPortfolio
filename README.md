@@ -4,7 +4,7 @@
 
 This repository is my Beginner Developer Ecosystem Portfolio for CSE103. It collects the work from the semester: Linux system documentation, shell automation scripts, REST API interaction, and my professional developer profile.
 
-**Links:** [GitHub](https://github.com/Akshara0902) | [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME) | [Live Portfolio Website](https://akshara0902.github.io/DeveloperPortfolio)
+**Links:** [GitHub](https://github.com/lakradhruv028) | [Live Portfolio Website](https://lakradhruv028.github.io/DeveloperPortfolio)
 
 ---
 
@@ -25,8 +25,8 @@ Supporting files: [Screenshots/](./Screenshots) holds evidence screenshots, and 
 
 | Repository | Description | Tech Stack | Status |
 |------------|-------------|------------|--------|
-| [cse103-lab-Lab3](https://github.com/Akshara0902/cse103-lab-Lab3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [DeveloperPortfolio](https://github.com/Akshara0902/DeveloperPortfolio) | This portfolio | Markdown, HTML | Active |
+| [cse103-lab-Lab3](https://github.com/lakradhruv028/cse103-lab-Lab3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
+| [DeveloperPortfolio](https://github.com/lakradhruv028/DeveloperPortfolio) | This portfolio | Markdown, HTML | Active |
 
 ---
 
